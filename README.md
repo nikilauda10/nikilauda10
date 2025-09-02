@@ -49,6 +49,21 @@
 </span>
 
 
+
+
+
+
+## Nikilauda's Stats
+
+<p align="center">
+	<a href="https://github.com/nikilauda10">
+	<img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=nikilauda10&show_icons=true" alt="nikilauda10">
+	<img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=nikilauda10" alt="nikilauda10">
+	</a>
+	<br/>
+</p>
+<br/>
+
 ## 🤝 Connect with me
 <p align="center">
 	<a href= "https://www.facebook.com/nicholas.sotelo.12/?locale=es_LA">
